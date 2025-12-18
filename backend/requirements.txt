@@ -1,0 +1,9 @@
+flask
+flask-cors
+google-generativeai
+pypdf
+python-dotenv
+pdf2image
+Pillow
+
+
